@@ -1,0 +1,21 @@
+# Generated questionnaire outputs
+outputs/
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local secrets/config
+.env
+*.local
+*.secret
+*.key
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

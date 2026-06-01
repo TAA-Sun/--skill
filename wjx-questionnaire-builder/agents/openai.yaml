@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: "问卷星问卷生成器"
+  short_description: "从半结构化 Word 草稿生成问卷星复核稿和草稿"
+  default_prompt: "Use $wjx-questionnaire-builder to parse my semi-structured Word questionnaire, render a review draft, and create a WJX draft only after I confirm it."
